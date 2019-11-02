@@ -1,0 +1,1 @@
+Bash-dev Wiki is the main documentation source for this repository.
